@@ -35,8 +35,11 @@
   <url type="homepage">https://github.com/go-musicfox/go-musicfox</url>
   
   <releases>
-    <release version="5.2.1" date="2026-11-29">
+    <release version="5.3.0" date="2026-12-05">
       <description></description>
+    </release>
+    <release version="5.2.1" date="2026-11-29">
+      <description/>
     </release>
     <release version="5.1.0" date="2026-08-10">
       <description/>
